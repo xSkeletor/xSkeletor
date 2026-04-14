@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=xskeletor">
+  <img src="https://ghstats.dev/api/card?username=xskeletor&hide_title=true">
   
   <br>
   
